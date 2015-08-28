@@ -11,7 +11,7 @@ Mugshot exposes an `interfaces` property, where you will find all the existing i
 
 You can write your own adapter `extending` this `interfaces`, this way you will stay in touch with your **favourites tools**.
 
-## Exemplification
+## Example
 
 Please also check out the [existing adapters](https://github.com/uberVU/mugshot/tree/master/lib/adapters), after reading this wiki.
 
